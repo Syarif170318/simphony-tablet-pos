@@ -20,4 +20,6 @@ flowchart LR
 
 ---
 
-*Portfolio showcase. The source code is private and is not distributed. A demo and technical discussion are available on request.*
+## 🔒 Source code
+
+The **full source code of this project exists and is kept in a private repository**. This page is the public overview. I can show the code and a live demo during an interview.
